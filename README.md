@@ -40,7 +40,7 @@ pip install watchdog
    ```
 2. Enter the target folder path when prompted (without leading spaces):
    ```text
-   Type Your Target Folder: C:\Users\TOSHIBA\Desktop\Ilmi\project automatisasi\uji
+   Type Your Target Folder: C:\Users\username\folder_destination
    ```
 3. The script will immediately organize existing files in that directory and continue watching for new ones in real time. Press `Ctrl + C` to stop monitoring.
 
