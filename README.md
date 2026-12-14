@@ -10,7 +10,7 @@ A Python automation script that automatically organizes and categorizes files in
 
 ## Project Structure
 ```text
-project-automatisasi/
+File_Organizer/
 ├── file_manager.py    # Main real-time folder watcher and file organizer
 └── README.md          # Project documentation
 ```
